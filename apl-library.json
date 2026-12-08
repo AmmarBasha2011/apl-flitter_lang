@@ -1,0 +1,20 @@
+{
+  "name": "flitter_lang",
+  "package": "flitter-lang",
+  "version": "1.0.0",
+  "title": "مكتبة flitter_lang — مكتبة flitter للغة APL للغة APL",
+  "description": "مكتبة flitter للغة APL. كلمات عربية للغة APL تلف حزمة flitter.",
+  "entry": "flitter_lang_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flitter-lang"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flitter_lang"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flitter_lang"
+}
