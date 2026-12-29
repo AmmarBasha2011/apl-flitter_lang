@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة flitter_lang للغة APL
 
 مكتبة flitter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flitter`.
